@@ -272,14 +272,6 @@
             <h3 class="c-heading-04">東海・甲信エリア</h3>
             <div class="p-company-branch__sub">
                 <div class="p-company-branch__sub-card">
-                    <h4 class="p-company-branch__name">山梨支店</h4>
-                    <p class="address">
-                        〒400-0032<br>
-                        山梨県甲府市中央4丁目8-2<br>
-                        上杉ビル4F
-                    </p>
-                </div>
-                <div class="p-company-branch__sub-card">
                     <h4 class="p-company-branch__name">静岡支店</h4>
                     <p class="address">
                         〒420-0873<br>
@@ -315,6 +307,14 @@
                         〒541-0059<br>
                         大阪府大阪市中央区博労町3丁目5-1<br>
                         御堂筋グランタワー18F
+                    </p>
+                </div>
+                <div class="p-company-branch__sub-card">
+                    <h4 class="p-company-branch__name">大阪第二支店</h4>
+                    <p class="address">
+                        〒567-0057<br>
+                        大阪府茨木市豊川1丁目29-10<br>
+                        ライトベース豊川01
                     </p>
                 </div>
                 <div class="p-company-branch__sub-card">
