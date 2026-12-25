@@ -234,35 +234,11 @@
             <h3 class="c-heading-04">関東エリア</h3>
             <div class="p-company-branch__sub">
                 <div class="p-company-branch__sub-card">
-                    <h4 class="p-company-branch__name">群馬支店</h4>
-                    <p class="address">
-                        〒370-0831<br>
-                        群馬県高崎市あら町206<br>
-                        高崎あら町センタービル3F
-                    </p>
-                </div>
-                <div class="p-company-branch__sub-card">
-                    <h4 class="p-company-branch__name">埼玉東支店</h4>
-                    <p class="address">
-                        〒344-0067<br>
-                        埼玉県春日部市中央1丁目2-2<br>
-                        カドヤ第3ビル8F
-                    </p>
-                </div>
-                <div class="p-company-branch__sub-card">
                     <h4 class="p-company-branch__name">埼玉西支店</h4>
                     <p class="address">
                         〒360-0847<br>
                         埼玉県熊谷市籠原南1丁目318<br>
                         平成ビル2F-A
-                    </p>
-                </div>
-                <div class="p-company-branch__sub-card">
-                    <h4 class="p-company-branch__name">横浜支店</h4>
-                    <p class="address">
-                        〒244-0801<br>
-                        神奈川県横浜市戸塚区品濃町548-2<br>
-                        東戸塚NSビル4F
                     </p>
                 </div>
             </div>
